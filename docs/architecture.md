@@ -52,7 +52,7 @@ soundtrack), which is why 55 tests run in Node without a DOM. Content lives
 in `data/questions/` (eight authored sections), `data/daily.ts` (31-day
 cycle), and `features/storage.ts` (local persistence plus labelled demo
 leaderboard and bracket entrants). Styling is one design system in
-`styles/app.css`: midnight sapphire, gold liquid glass, Cinzel display type,
+`styles/app.css`: midnight sapphire neumorphism, gold throughout, Cinzel display type,
 mobile first.
 
 ## Backend structure

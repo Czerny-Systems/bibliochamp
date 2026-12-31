@@ -1,5 +1,5 @@
 /**
- * Purpose: reusable Bibliochamp UI primitives — liquid-glass cards, gold
+ * Purpose: reusable Bibliochamp UI primitives — neumorphic sapphire cards (pressed out), gold
  * buttons, badges, stats, progress, and simple SVG charts.
  * Why: one shared design system so every view looks like the same arena.
  * Built by Czerny Systems (https://www.czernysystems.com).
@@ -15,7 +15,7 @@ const DONUT_CIRCUMFERENCE = 2 * Math.PI * DONUT_RADIUS; // Donut stroke length.
 export interface ChartDatum { label: string; value: number }
 
 // ===== Core Logic =====
-/** Liquid-glass panel that frames most content. */
+/** Neumorphic raised panel that frames most content. */
 export function GlassCard({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <section className={`glass-card ${className}`}>{children}</section>;
 }
@@ -35,7 +35,7 @@ export function GoldButton({ variant = "gold", className = "", ...props }:
   return <button type="button" className={`btn btn-${variant} ${className}`} {...props} />;
 }
 /** Small pill label (difficulty, demo marker, testament...). */
-export function Badge({ children, tone = "gold" }: { children: ReactNode; tone?: "gold" | "sapphire" | "muted" | "green" | "red" }) {
+export function Badge({ children, tone = "gold" }: { children: ReactNode; tone?: "gold" | "sapphire" | "muted" | "dim" }) {
   return <span className={`badge badge-${tone}`}>{children}</span>;
 }
 /** Big number with a caption, for scoreboards and stats. */
@@ -120,6 +120,23 @@ export function CrownMark({ size = 44 }: { size?: number }) {
       <circle cx={14} cy={16} r={3.4} fill="currentColor" />
       <circle cx={32} cy={10} r={3.8} fill="currentColor" />
       <circle cx={50} cy={16} r={3.4} fill="currentColor" />
+    </svg>
+  );
+}
+
+/** Stroke icons for the mobile floating navbar (sapphire/gold via currentColor). */
+export function NavIcon({ name, size = 24 }: { name: "arena" | "daily" | "play" | "study" | "profile"; size?: number }) {
+  const paths: Record<string, ReactNode> = {
+    arena: <path d="M4 18 L6.5 8 L11 13 L12 6 L13 13 L17.5 8 L20 18 Z M5 21 H19" />,
+    daily: <><circle cx="12" cy="12" r="4" /><path d="M12 2.5 V5 M12 19 V21.5 M2.5 12 H5 M19 12 H21.5 M5 5 L6.8 6.8 M17.2 17.2 L19 19 M19 5 L17.2 6.8 M6.8 17.2 L5 19" /></>,
+    play: <path d="M5 4 L19 12 L5 20 Z" />,
+    study: <path d="M5 4 H11 V20 H5 Z M13 4 H19 V20 H13 Z M11 4 C11.7 3.2 12.3 3.2 13 4 M11 20 C11.7 19.2 12.3 19.2 13 20" />,
+    profile: <><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5 C6 16.5 9 14.8 12 14.8 C15 14.8 18 16.5 19.5 20.5" /></>,
+  };
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+      {paths[name]}
     </svg>
   );
 }

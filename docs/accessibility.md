@@ -22,8 +22,9 @@ players using keyboards, screen readers, reduced motion, or no sound.
   `prefers-reduced-motion`; animation is decorative, never informational.
 - **Responsive, mobile first:** layout stacks from phone to desktop, tap
   targets are full-width choice plates, text scales with clamp-based type.
-- **Contrast:** ink on midnight sapphire with gold accents; dim and faint
-  text reserved for secondary metadata, never for question prompts.
+- **Contrast:** measured on the neumorphic surface `#0e1a4a`: ink 14.75:1,
+  dim 10.51:1, faint 7.09:1, gold-300 12.35:1; text on gold buttons
+  9.82:1. Depth shadows are decoration; readability never depends on them.
 
 ## Known gaps
 

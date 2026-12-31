@@ -5,7 +5,7 @@
  * map, profile/stats, achievements, match history, settings/sound,
  * help/rules, admin question browser, and about.
  * Why: one shell wiring the pure match engine, synthesized sound, question
- * bank, and local persistence into a mobile-first liquid-glass experience.
+ * bank, and local persistence into a mobile-first neumorphic sapphire-and-gold experience.
  * Built by Czerny Systems (https://www.czernysystems.com).
  * Copyright © Czerny Systems. All Rights Reserved.
  */
@@ -32,8 +32,8 @@ import {
 } from "./features/storage"; // Local persistence + labelled demo data.
 import {
   AttemptPips, Badge, BarChart, CrownMark, DonutChart, EmptyState, GlassCard,
-  GoldButton, ProgressBar, SectionTitle, Stat,
-} from "./components/ui"; // Shared liquid-glass primitives.
+  GoldButton, NavIcon, ProgressBar, SectionTitle, Stat,
+} from "./components/ui"; // Shared neumorphic primitives.
 
 // ===== Constants =====
 const CZERNY_URL = "https://www.czernysystems.com"; // Canonical builder link, exact.
@@ -46,6 +46,15 @@ const NAV: { route: Route; label: string }[] = [
   { route: "study", label: "Study" }, { route: "books", label: "66 Books" },
   { route: "leaderboard", label: "Leaderboard" }, { route: "profile", label: "Profile" },
   { route: "help", label: "Rules" },
+];
+// Mobile floating navbar tabs; center Play is the raised gold button.
+// Aliases keep the right tab lit on related routes (match -> Play, etc).
+const MOBILE_NAV: { route: Route; label: string; icon: "arena" | "daily" | "play" | "study" | "profile"; aliases: Route[] }[] = [
+  { route: "home", label: "Arena", icon: "arena", aliases: ["home"] },
+  { route: "daily", label: "Daily", icon: "daily", aliases: ["daily"] },
+  { route: "play", label: "Play", icon: "play", aliases: ["play", "match", "championship"] },
+  { route: "study", label: "Study", icon: "study", aliases: ["study", "books"] },
+  { route: "profile", label: "Profile", icon: "profile", aliases: ["profile", "leaderboard", "achievements", "history", "settings", "help", "admin", "about"] },
 ];
 const DIFFICULTIES: { value: Difficulty; label: string }[] = [
   { value: "foundation", label: "Foundation" }, { value: "disciple", label: "Disciple" },
@@ -242,8 +251,8 @@ export default function App() {
           </p>
           <div className="btn-row hero-actions">
             <GoldButton onClick={() => { unlockSound(); go("play"); }}>⚔ Enter the Arena</GoldButton>
-            <GoldButton variant="ghost" onClick={() => go("daily")}>🍞 Daily Bread</GoldButton>
-            <GoldButton variant="ghost" onClick={() => go("championship")}>🏆 Championship</GoldButton>
+            <GoldButton variant="ghost" onClick={() => go("daily")}>✦ Daily Bread</GoldButton>
+            <GoldButton variant="ghost" onClick={() => go("championship")}>♕ Championship</GoldButton>
           </div>
           <p className="faint" style={{ marginTop: 18 }}>
             {ALL_QUESTIONS.length} questions across {booksWithQuestions.length} books ·{" "}
@@ -259,12 +268,12 @@ export default function App() {
         <SectionTitle eyebrow="Choose your contest" title="Ways to Compete" />
         <div className="grid grid-3">
           {[
-            { icon: "🤖", title: "Face the CPU", body: "Four strengths, from Foundation to a Champion CPU that rarely misses. Pick your rounds, filters, and timer.", route: "play" as Route },
-            { icon: "👥", title: "Pass and Play", body: "Two names, one device, alternating starts. Three attempts each, and the steal keeps every question alive.", route: "play" as Route },
-            { icon: "🏆", title: "Championship Bracket", body: "Eight entrants, single elimination. You and seven demo rivals; the crown is earned one match at a time.", route: "championship" as Route },
-            { icon: "🍞", title: "Daily Bread", body: "A verse, a topic, a reflection, a prayer, a reading — and a five-question daily challenge, same for everyone today.", route: "daily" as Route },
-            { icon: "📚", title: "Study Library", body: "Browse and search every question with its nine-part explanation. Bookmark, take notes, grow between matches.", route: "study" as Route },
-            { icon: "🗺", title: "66-Book Map", body: "Watch the whole canon light up book by book as you answer correctly from Genesis to Revelation.", route: "books" as Route },
+            { icon: "♞", title: "Face the CPU", body: "Four strengths, from Foundation to a Champion CPU that rarely misses. Pick your rounds, filters, and timer.", route: "play" as Route },
+            { icon: "♟♟", title: "Pass and Play", body: "Two names, one device, alternating starts. Three attempts each, and the steal keeps every question alive.", route: "play" as Route },
+            { icon: "♕", title: "Championship Bracket", body: "Eight entrants, single elimination. You and seven demo rivals; the crown is earned one match at a time.", route: "championship" as Route },
+            { icon: "✦", title: "Daily Bread", body: "A verse, a topic, a reflection, a prayer, a reading — and a five-question daily challenge, same for everyone today.", route: "daily" as Route },
+            { icon: "☰", title: "Study Library", body: "Browse and search every question with its nine-part explanation. Bookmark, take notes, grow between matches.", route: "study" as Route },
+            { icon: "✧", title: "66-Book Map", body: "Watch the whole canon light up book by book as you answer correctly from Genesis to Revelation.", route: "books" as Route },
           ].map((card) => (
             <GlassCard key={card.title} className="mode-card">
               <span className="mode-icon" aria-hidden="true">{card.icon}</span>
@@ -298,8 +307,8 @@ export default function App() {
         </SectionTitle>
         <GlassCard>
           <div className="btn-row" role="tablist" aria-label="Match mode">
-            <GoldButton variant={mode === "cpu" ? "gold" : "ghost"} onClick={() => setMode("cpu")}>🤖 Vs CPU</GoldButton>
-            <GoldButton variant={mode === "pass" ? "gold" : "ghost"} onClick={() => setMode("pass")}>👥 Pass and Play</GoldButton>
+            <GoldButton variant={mode === "cpu" ? "gold" : "ghost"} onClick={() => setMode("cpu")}>♞ Vs CPU</GoldButton>
+            <GoldButton variant={mode === "pass" ? "gold" : "ghost"} onClick={() => setMode("pass")}>♟♟ Pass and Play</GoldButton>
           </div>
           <div className="grid grid-2" style={{ marginTop: 18 }}>
             <div className="field"><label htmlFor="p1">Player One name</label>
@@ -375,16 +384,16 @@ export default function App() {
         <div className="scoreboard">
           {match.players.map((player, i) => (
             <div key={player.id} className={`player-plate ${match.activeIndex === i && match.phase !== "finished" ? "active" : ""}`}>
-              <div className="player-name">{player.name}{player.isCpu ? " 🤖" : ""}</div>
+              <div className="player-name">{player.name}{player.isCpu ? " ♞" : ""}</div>
               <div className="player-score">{player.score}</div>
               <AttemptPips left={MAX_ATTEMPTS_PER_PLAYER - match.attemptsUsed[i]} />
-              <div className="faint">{player.correctCount} correct · streak {player.streak}{player.streak >= 2 ? " 🔥" : ""}</div>
+              <div className="faint">{player.correctCount} correct · streak {player.streak}{player.streak >= 2 ? " ★" : ""}</div>
             </div>
           )).reduce<React.ReactNode[]>((acc, plate, i) => (i === 0 ? [plate] : [...acc, <div key="vs" className="versus">VS</div>, plate]), [])}
         </div>
         {match.phase === "finished" ? (
           <GlassCard className="winner-banner">
-            <span className="trophy" aria-hidden="true">{match.isDraw ? "🤝" : "🏆"}</span>
+            <span className="trophy" aria-hidden="true">{match.isDraw ? "⚖" : "♕"}</span>
             <h2>{match.isDraw ? "An Honourable Draw" : `${match.players[match.winnerIndex ?? 0].name} Wins the Match!`}</h2>
             <p className="serif">{match.players[0].name} {match.players[0].score} — {match.players[1].score} {match.players[1].name}</p>
             <p className="dim">League points earned: {leaguePoints(match.players[0].score, match.players[1].score)}</p>
@@ -424,9 +433,11 @@ export default function App() {
                     <button key={i} type="button" className={className}
                       disabled={revealed || eliminated || active.isCpu}
                       onClick={() => applyAnswer(i)}
-                      aria-label={`Choice ${CHOICE_LETTERS[i]}: ${choice}${eliminated ? " (eliminated)" : ""}`}>
+                      aria-label={`Choice ${CHOICE_LETTERS[i]}: ${choice}${revealed && isCorrect ? " (correct answer)" : eliminated ? " (eliminated, wrong)" : ""}`}>
                       <span className="choice-letter">{CHOICE_LETTERS[i]}</span>
-                      <span>{choice}{revealed && isCorrect ? " ✓" : ""}</span>
+                      <span>{choice}</span>
+                      {revealed && isCorrect ? <span className="choice-mark" aria-hidden="true">✓ Correct</span> : null}
+                      {revealed && eliminated && !isCorrect ? <span className="choice-mark" aria-hidden="true">✕</span> : null}
                     </button>
                   );
                 })}
@@ -436,7 +447,7 @@ export default function App() {
                   <GoldButton variant="ghost" onClick={applyPass}>Pass {match.phase === "steal" ? "(reveal answer)" : "to opponent (steal)"}</GoldButton>
                 </div>
               ) : null}
-              {active.isCpu && match.phase !== "revealed" ? <p className="dim" style={{ marginTop: 14 }}>🤖 {active.name} is thinking…</p> : null}
+              {active.isCpu && match.phase !== "revealed" ? <p className="dim" style={{ marginTop: 14 }}>♞ {active.name} is thinking…</p> : null}
             </GlassCard>
             {match.phase === "revealed" ? (
               <GlassCard>
@@ -503,12 +514,12 @@ export default function App() {
         </SectionTitle>
         {!bracket ? (
           <EmptyState title="No championship in progress" body="Enter the bracket and chase the crown."
-            action={<GoldButton onClick={startChampionship}>🏆 Enter the Championship</GoldButton>} />
+            action={<GoldButton onClick={startChampionship}>♕ Enter the Championship</GoldButton>} />
         ) : (
           <>
             {bracket.championId ? (
               <GlassCard className="winner-banner">
-                <span className="trophy" aria-hidden="true">👑</span>
+                <span className="trophy" aria-hidden="true">♛</span>
                 <h2>{entrantName(bracket.championId)} is Bibliochamp!</h2>
                 <GoldButton onClick={startChampionship}>Start a New Championship</GoldButton>
               </GlassCard>
@@ -521,7 +532,7 @@ export default function App() {
             <div className="bracket">
               {rounds.map((round) => (
                 <div key={round} className="bracket-round">
-                  <h3 className="center">{round}{round === "Championship Final" ? " 👑" : ""}</h3>
+                  <h3 className="center">{round}{round === "Championship Final" ? " ♛" : ""}</h3>
                   {bracket.matches.filter((m) => m.round === round).map((m) => {
                     const playerMatch = m.slotA === "player" || m.slotB === "player";
                     const playable = playerMatch && !m.winnerId && m.slotA && m.slotB;
@@ -533,7 +544,7 @@ export default function App() {
                           const isLoser = m.winnerId !== null && id !== null && m.winnerId !== id;
                           return (
                             <div key={slot as string} className={`bracket-slot ${isWinner ? "winner" : ""} ${isLoser ? "loser" : ""}`}>
-                              <span>{isWinner ? "👑 " : ""}{entrantName(id)}</span>
+                              <span>{isWinner ? "♛ " : ""}{entrantName(id)}</span>
                               <span>{score === null ? "" : score}</span>
                             </div>
                           );
@@ -563,7 +574,7 @@ export default function App() {
           <tbody>
             {entries.map((entry, i) => (
               <tr key={entry.id} className={entry.isDemo ? "" : "row-player"}>
-                <td>{i === 0 ? "👑" : i + 1}</td>
+                <td>{i === 0 ? "♛" : i + 1}</td>
                 <td>{entry.name} {entry.isDemo ? <Badge tone="muted">Demo</Badge> : <Badge>You</Badge>}</td>
                 <td><strong>{entry.points}</strong></td><td>{entry.wins}</td><td>{entry.draws}</td>
                 <td>{entry.losses}</td><td>{entry.totalScore.toLocaleString()}</td>
@@ -584,20 +595,20 @@ export default function App() {
         </SectionTitle>
         <div className="grid grid-2">
           <GlassCard>
-            <h3>📜 Verse of the Day</h3>
+            <h3>❝ Verse of the Day</h3>
             <blockquote className="verse-block">“{daily.verseText}”<br /><span className="faint">— {daily.verseReference}</span></blockquote>
-            <h3>📖 Today's Reading</h3><p className="serif">{daily.readingReference}</p>
+            <h3>☰ Today's Reading</h3><p className="serif">{daily.readingReference}</p>
           </GlassCard>
           <GlassCard>
-            <h3>🪞 Reflection</h3><p className="serif">{daily.reflectionQuestion}</p>
-            <h3>🙏 Prayer</h3><p className="serif">{daily.prayerPrompt}</p>
+            <h3>◐ Reflection</h3><p className="serif">{daily.reflectionQuestion}</p>
+            <h3>✦ Prayer</h3><p className="serif">{daily.prayerPrompt}</p>
           </GlassCard>
         </div>
         <GlassCard className="center">
           <h3>⚔ Daily Challenge</h3>
           <p className="dim">Five questions chosen deterministically for {todayKey} — the same set on every device today. You face a Disciple CPU.</p>
           <p>{challenge.map((q) => q.book).join(" · ")}</p>
-          {done ? <Badge tone="green">✓ Completed today</Badge> : null}
+          {done ? <Badge tone="gold">✓ Completed today</Badge> : null}
           <div className="btn-row hero-actions" style={{ marginTop: 14 }}>
             <GoldButton disabled={challenge.length === 0} onClick={() => {
               unlockSound();
@@ -686,7 +697,7 @@ export default function App() {
                   <Badge>{q.book}</Badge><Badge tone="muted">{q.category}</Badge>
                   <Badge tone="muted">{difficultyLabel(q.difficulty)}</Badge>
                   {bookmarks.includes(q.id) ? <Badge>★</Badge> : null}
-                  {correctSet.has(q.id) ? <Badge tone="green">✓ Answered</Badge> : null}
+                  {correctSet.has(q.id) ? <Badge tone="gold">✓ Answered</Badge> : null}
                 </span>
                 <span className="serif" style={{ display: "block" }}>{q.prompt}</span>
                 <span className="faint">{q.reference}</span>
@@ -764,8 +775,8 @@ export default function App() {
           </GlassCard>
         </div>
         <div className="btn-row">
-          <GoldButton variant="ghost" onClick={() => go("achievements")}>🏅 Achievements</GoldButton>
-          <GoldButton variant="ghost" onClick={() => go("history")}>📜 Match History</GoldButton>
+          <GoldButton variant="ghost" onClick={() => go("achievements")}>★ Achievements</GoldButton>
+          <GoldButton variant="ghost" onClick={() => go("history")}>❝ Match History</GoldButton>
           <GoldButton variant="ghost" onClick={() => go("settings")}>⚙ Settings & Sound</GoldButton>
         </div>
       </>
@@ -783,7 +794,7 @@ export default function App() {
             <GlassCard key={a.id} className={`achievement ${a.unlocked ? "" : "locked"}`}>
               <span className="icon" aria-hidden="true">{a.icon}</span>
               <div style={{ flex: 1 }}>
-                <h3>{a.title} {a.unlocked ? <Badge tone="green">Unlocked</Badge> : null}</h3>
+                <h3>{a.title} {a.unlocked ? <Badge tone="gold">Unlocked</Badge> : null}</h3>
                 <p className="dim">{a.description}</p>
                 <ProgressBar percent={(a.progress / a.target) * 100} label={`${a.title} progress`} />
                 <p className="faint">{a.progress} / {a.target}</p>
@@ -810,7 +821,7 @@ export default function App() {
                   <tr key={h.id}>
                     <td>{new Date(h.date).toLocaleDateString()}</td><td>{h.mode}</td><td>{h.opponentName}</td>
                     <td>{h.playerScore} — {h.opponentScore}</td>
-                    <td>{h.result === "win" ? <Badge tone="green">Win</Badge> : h.result === "draw" ? <Badge tone="muted">Draw</Badge> : <Badge tone="red">Loss</Badge>}</td>
+                    <td>{h.result === "win" ? <Badge tone="gold">Win</Badge> : h.result === "draw" ? <Badge tone="muted">Draw</Badge> : <Badge tone="dim">Loss</Badge>}</td>
                     <td>{h.leaguePoints}</td>
                   </tr>
                 ))}
@@ -876,15 +887,15 @@ export default function App() {
             <p>Fail all three and the question passes as a <strong>steal</strong>: your opponent gets their own 3 attempts on a fresh board. If both fail, the answer is revealed with its full explanation.</p>
             <p>You may also <strong>pass</strong> at any time, handing the steal over immediately. An optional turn timer can be set in match setup; running out of time spends your turn.</p>
           </GlassCard>
-          <GlassCard><h3>👑 Scoring</h3>
+          <GlassCard><h3>♛ Scoring</h3>
             <p>Correct on attempt one, two, three: <strong>100 / 60 / 30</strong> base points, multiplied by difficulty — Foundation ×1, Disciple ×1.5, Scholar ×2, Champion ×3.</p>
             <p>Answer streaks earn a bonus from the second consecutive correct answer, up to +50. A miss or a pass breaks your streak.</p>
             <p>Tied at the end? <strong>Sudden-death tiebreak</strong> questions decide it. League points: win 3, blowout win (300+ margin) 4, draw 1.</p>
           </GlassCard>
-          <GlassCard><h3>🤖 The CPU</h3>
+          <GlassCard><h3>♞ The CPU</h3>
             <p>Four strengths: Foundation, Disciple, Scholar, and Champion. Stronger CPUs know more answers and reply faster — but even the Champion CPU misses sometimes, and the steal is always your door back in.</p>
           </GlassCard>
-          <GlassCard><h3>📖 Every Question Teaches</h3>
+          <GlassCard><h3>☰ Every Question Teaches</h3>
             <p>After each reveal you get the verse and a nine-part explanation: Who, What, When, Where, Why, How, the Spiritual Truth, how it Points to Jesus, and what it means for Culture Today. Bookmark questions and study them later in the library.</p>
           </GlassCard>
         </div>
@@ -989,6 +1000,21 @@ export default function App() {
         <p>Built by <a href={CZERNY_URL} target="_blank" rel="noreferrer">Czerny Systems</a> · {CZERNY_URL}</p>
         <p>Copyright © {new Date().getFullYear()} Czerny Systems. All Rights Reserved.</p>
       </footer>
+      <nav className="mobile-nav" aria-label="Primary">
+        {MOBILE_NAV.map((item) => {
+          const active = item.aliases.includes(route);
+          const center = item.route === "play";
+          return (
+            <a key={item.route} href={`#/${item.route}`}
+              className={`mobile-tab${center ? " mobile-tab-center" : ""}${active ? " active" : ""}`}
+              aria-label={center ? "Play a match" : item.label}
+              aria-current={active ? "page" : undefined}>
+              <span className="mobile-tab-icon"><NavIcon name={item.icon} size={center ? 27 : 23} /></span>
+              <span className="mobile-tab-label">{item.label}</span>
+            </a>
+          );
+        })}
+      </nav>
     </div>
   );
 }

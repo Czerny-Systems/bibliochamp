@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 <div align="center">
 
 ![Bibliochamp animated hero](docs/screenshots/hero-animated.svg)
@@ -31,6 +33,9 @@ desktop and phone screenshots · 125-item table of contents below.
 
 **Name note:** Bibliochamp was checked clear in web search at naming time.
 That is a search check, not trademark clearance.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## Table of contents
 
@@ -203,33 +208,57 @@ That is a search check, not trademark clearance.
 
 ---
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 1. What Bibliochamp is
 
 Bibliochamp is the Bible Championship Arena by [Czerny Systems](https://www.czernysystems.com): a majestic sapphire-and-gold contest over **330 authored questions covering all 66 books**, where two players alternate starting each question, get **three attempts** each, and a failed question passes to the opponent as a **steal**. Every reveal teaches through a verse and a **nine-part explanation**. It ships as a playable web arena, an ASP.NET Core API with 157 routes, and shared TypeScript contracts.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 2. Who it is for
 
 Churches, families, Bible study groups, youth groups, and individual readers who want Scripture knowledge tested like a championship and taught like a study. Foundation questions welcome new believers; Champion questions separate finalists.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 3. What it is not
 
 Not a live global ranking, not realtime online multiplayer, and not an open-source project. Demo rivals are labelled Demo, authentication is demo mode, and the software and content are proprietary, all rights reserved. Honest limits are listed near the end of this README.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 4. The slogan and the crown
 
-**Sixty-six books. Three attempts. One steal.** The crown mark, midnight sapphire (`#060b26`), and gold (`#eec25e`) liquid glass give the arena a championship feel: Cinzel display type, serif verses, and glass cards over a starfield-deep backdrop.
+**Sixty-six books. Three attempts. One steal.** The crown mark, midnight sapphire (`#060b26`), and gold (`#eec25e`) neumorphism give the arena a championship feel: buttons and cards pressed out with dual sapphire shadows, input fields pressed in with inset shadows, sapphire and gold all throughout with no isolated colors, Cinzel display type, and serif verses over a starfield-deep backdrop. Full system in [docs/design-system.md](docs/design-system.md); launch distance in [docs/publishing-checklist.md](docs/publishing-checklist.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 5. Product name status
 
 The name **Bibliochamp** was checked clear in web search at naming time: no competing product of that name surfaced. That is a search check, **not trademark clearance**. Proper trademark clearance is required before commercial launch under the name, and nothing in this repository should be read as a legal opinion.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 6. Measured scale
 
 Counted by `scripts/measure.py` on 2026-12-31, excluding dependencies, build output, lockfiles, and binary media: **147 text files, 23,792 lines** (TypeScript 11,855 in 24 files, C# 6,176 in 27 files, Markdown 2,925 in 42 files, TSX 1,147, Python 309, capture script 282, CSS 222). Plus 330 questions, 66 books, 15 web views, 157 API routes, 55 frontend tests passing, 82 backend test cases, and 21 real screenshots.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 7. Repository map
 
 `apps/web` is the React arena, `apps/api` is the ASP.NET Core API and its tests, `packages/shared` is the `@czerny-systems/bibliochamp-shared` contracts package, `docs/` holds guides, ADRs, screenshots, and demo assets, `scripts/` holds capture, demo-asset, and measurement tooling, and `.github/` holds CI, publishing, release workflows, and templates.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 8. Animated hero
 
@@ -237,11 +266,17 @@ Counted by `scripts/measure.py` on 2026-12-31, excluding dependencies, build out
 
 A pure-vector animated hero in sapphire and gold: crown, shimmering wordmark, slogan, and the three headline numbers. It is text, so it survives text-only pushes.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 9. Hero composite: desktop and phone
 
 ![Bibliochamp hero composite](docs/screenshots/hero.svg)
 
 Real captures composited on the sapphire backdrop: desktop arena home beside a phone match in progress. The PNG twin (`docs/screenshots/hero.png`, 1920x1200) is a local binary asset; the SVG wrapper above embeds the same frame as text.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 10. Animated demo tour
 
@@ -249,21 +284,36 @@ Real captures composited on the sapphire backdrop: desktop arena home beside a p
 
 An animated SVG cycling eight real captures (home, setup, match, bracket, daily, study, book map, leaderboard) with captions, 22.4 seconds per loop. A 1920x1080 MP4 of the same tour lives at `docs/demo/demo.mp4` as a local binary asset.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 11. How screenshots are made
 
 `node scripts/capture-screenshots.mjs` serves the built frontend and drives headless Chromium over the DevTools protocol, with zero npm dependencies. The match arena shot really clicks **Start Match**; the bracket shot really clicks **Enter the Championship**. Each view must render its expected keywords or capture fails, and `docs/screenshots/manifest.json` records route, viewport, title, and checksums. No generated imagery is used anywhere.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 12. Desktop screenshot index
 
 Desktop captures at 1440x900, each as `.png` (local) plus `.svg` text wrapper in `docs/screenshots/`: [home](docs/screenshots/home.svg), [play setup](docs/screenshots/play.svg), [match arena](docs/screenshots/match.svg), [championship bracket](docs/screenshots/championship.svg), [leaderboard](docs/screenshots/leaderboard.svg), [daily](docs/screenshots/daily.svg), [study](docs/screenshots/study.svg), [66-book map](docs/screenshots/books.svg), [profile](docs/screenshots/profile.svg), [achievements](docs/screenshots/achievements.svg), [settings](docs/screenshots/settings.svg), [rules](docs/screenshots/help.svg), [admin](docs/screenshots/admin.svg), [about](docs/screenshots/about.svg).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 13. Phone screenshot index
 
 Phone captures at 390x844 (2x) for the core flows: [home](docs/screenshots/home-phone.svg), [play setup](docs/screenshots/play-phone.svg), [match arena](docs/screenshots/match-phone.svg), [championship](docs/screenshots/championship-phone.svg), [daily](docs/screenshots/daily-phone.svg), [study](docs/screenshots/study-phone.svg), [66-book map](docs/screenshots/books-phone.svg). The arena is mobile first; desktop is the enhancement.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 14. Demo labelling in every image
 
 Seeded rivals and leaderboard rows visible in captures carry a **Demo** badge in the app itself. Screenshots are never retouched to hide that, and captions in the demo assets repeat it. What you see is the shipping UI with its honest labels.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 15. Feature matrix
 
@@ -284,209 +334,365 @@ Seeded rivals and leaderboard rows visible in captures carry a **Demo** badge in
 | Realtime multiplayer | Not wired | SignalR not wired | Roadmap, stated plainly |
 | Accounts | Local profile | Demo auth only | OIDC required in production |
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 16. Arena home
 
 Crown hero, slogan, live bank size (330 questions across 66 books), today's challenge state, career stat cards, six ways to compete, and latest achievements. The home view is a dashboard, not a landing page.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 17. Match setup
 
 Mode (CPU or pass-and-play), player names, CPU difficulty, rounds (5/10/15/20), turn timer (off/20/30/60), and filters for testament, book, category, and difficulty, with a live count of matching questions and an honest fallback to the full bank when filters leave fewer than three.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 18. Match arena
 
 Scoreboard plates with attempt pips, streaks, and correct counts; question badges for book, testament, category, and difficulty; four lettered choice plates; steal banner; timer ring; pass button; CPU thinking state; and the teaching reveal with bookmarking.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 19. Championship bracket
 
 Quarterfinal, semifinal, and final columns with winner crowns, scores, playable player matches, demo-versus-demo simulation, restart, and a champion banner. See [docs/championship.md](docs/championship.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 20. Leaderboard
 
 League table sorted by points, wins, then total score. Your row derives only from your real local results and is badged You; seeded rivals are badged Demo.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 21. Daily Bread view
 
 Verse, reading, reflection, and prayer above the five-question challenge card, with completion state and a lifetime completion count. Devotion renders before competition.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 22. Study library
 
 Search across prompt, book, reference, and verse; filter by testament, book, category, difficulty, and bookmarked-only; open any question for choices, the nine-part explanation, bookmark toggle, and a private note saved on-device.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 23. 66-book map
 
 Old Testament 39 and New Testament 27 grids, each book cell showing progress bar, correct/seen counts, and a complete state at 100 percent, under headline stats for books covered and bank mastery.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 24. Profile and stats
 
 Champion name editing, eight career stats, answer-accuracy donut, recent-scores bar chart, and shortcuts to achievements, history, and settings.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 25. Achievements
 
 Twelve honours with icons, descriptions, progress bars, and unlocked badges: Enter the Arena through Whole Counsel. Locked honours stay visible as goals.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 26. Match history
 
 Every finished contest recorded exactly once: date, mode, opponent, score, result badge, league points. Clearable without touching bookmarks or study progress.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 27. Settings and sound
 
 Effects mute, soundtrack toggle, volume slider, cue test buttons, and a plain explanation of on-device data. Preferences persist across visits.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 28. Rules view
 
 The published rules inside the app: contest flow, scoring table, league points, CPU strengths, championship, and daily, so players never need this README mid-match.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 29. Admin question browser
 
 Read-only inspection of the bank by section counts with search, for content review. Real administration is the audited API surface in [docs/admin-guide.md](docs/admin-guide.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 30. About view
 
 Product identity, builder link (exactly https://www.czernysystems.com), bank and rules summary, and the proprietary notice in-app.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 31. Alternating starts
 
 Players alternate starting each question, rotating first-attempt advantage fairly across the match. The scoreboard highlights whose turn it is; the starter for the next question is never a surprise.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 32. Three attempts
 
 The starter gets exactly three attempts. A wrong attempt eliminates that choice for that player only and spends an attempt pip. Correct on any attempt scores and closes the question.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 33. The steal
 
 Fail all three attempts, pass, or let the turn timer expire, and the question becomes a steal: the opponent gets three attempts of their own. A steal banner and alert cue announce the moment; the arena stays tense until both players have had their chance.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 34. Why the steal board is fresh
 
 The stealer sees all four choices again, including ones the starter eliminated. The starter's eliminations are information paid for with attempts; handing over a narrowed board would reward the stealer for the starter's work, collapse the steal into a coin flip, and let elimination arithmetic replace knowledge. A fresh board keeps the steal a genuine second contest. Full rationale in [docs/game-rules.md](docs/game-rules.md) and ADR 0002.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 35. Passing
 
 A player may pass at any time, handing the steal over immediately (or revealing the answer when passing during a steal). Passing is the honest move when you know you do not know.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 36. Turn timer
 
 Optional per-turn timer of 20, 30, or 60 seconds, off by default. Final seconds tick audibly and the timer ring warns visually; expiry spends the turn and opens the steal. Timer-off is the accessibility default.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 37. Scoring table
 
 Base points by attempt: 1st 100, 2nd 60, 3rd 30; a successful steal scores from the 30 base. Difficulty multiplies the base: Foundation x1, Disciple x1.5, Scholar x2, Champion x3, rounded to whole points. A Scholar first-attempt answer scores 200; a stolen Champion question scores 90.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 38. Streak bonus
 
 From a streak of two consecutive correct answers, each further correct answer adds 10 points per streak step beyond the threshold, capped at +50 per answer. A scoreless question resets the streak. Fire is rewarded, runaway inflation is not.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 39. Tiebreak
 
 Level scores after the final question go to sudden-death tiebreak questions until one player outscores the other on a question. An honourable draw is recorded only if the tiebreak pool ends level.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 40. League points
 
 Win 3, blowout win by 300 or more 4, draw 1, loss 0. League points feed the leaderboard and championship seeding story without distorting match scoring.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 41. CPU strengths
 
 Foundation 45 percent, Disciple 60, Scholar 75, Champion 90 percent correct per attempt, with think delays of 1400, 1100, 850, and 600 ms. The CPU chooses among non-eliminated choices by probability; it never peeks at the answer.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 42. Pass and play fairness
 
 Two humans share one device under identical rules, alternating starts. Names are editable in setup; history records the opponent name honestly.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 43. 330 questions, 66 books
 
 Every book from Genesis to Revelation has authored questions: 195 Old Testament, 135 New Testament. The home view states the live count from the bank itself, so the number on screen can never drift from the content.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 44. Bank sections
 
 Eight authored files: Pentateuch 25, History 60, Poetry 25, Major Prophets 25, Minor Prophets 60, Gospels 20, Acts and Paul 70, General letters and Revelation 45. Section counts surface in the admin browser.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 45. Difficulty mix
 
 Foundation 73, Disciple 145, Scholar 64, Champion 48. The centre of gravity is Disciple: stretching for a regular reader, welcoming to a new believer, with Champion depth for finals.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 46. Categories
 
 Teaching themes such as Covenant, Prophecy, Judgment, Hope, Wisdom, Faith, Resurrection, and Prayer power study filtering and themed matches. Categories describe the lesson, not just the location.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 47. Distractor standard
 
 Wrong choices must be plausible to someone who half-remembers the passage, never joke options, and never a second defensible answer. The correct answer must be defensible from the cited reference alone.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 48. Verse excerpts
 
 Short public-domain (KJV) verse excerpts with precise references accompany every question and daily entry, shown in the reveal and study views.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 49. Bank validation
 
 Unique ids, canonical book/testament agreement, exactly four distinct choices, correct index in range, and all nine explanation sections non-empty, enforced by engine validation, API validation, and CI bank tests.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 50. Explanation model overview
 
 Nine sections move from text to truth to today: Who, What, When, Where, Why, How, Spiritual Truth, Points to Jesus, Culture Today. Full model in [docs/explanation-model.md](docs/explanation-model.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 51. Who, What, When, Where
 
 The first four sections anchor the passage: who is acting, what happened, when in redemptive history, and where, with place treated as meaningful rather than trivia.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 52. Why and How
 
 Why names what was at stake in God's action; How traces the means. Together they stop explanations from becoming bare facts and start forming understanding.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 53. Spiritual Truth
 
 The enduring doctrine the passage teaches about God or humanity, stated plainly and tied to this text, not generic filler.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 54. Points to Jesus
 
 Every question, Old Testament included, makes a real canonical connection to Christ: promise, type, prophecy, contrast, or fulfilment. The whole Bible is read as one story.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 55. Culture Today
 
 The passage landed in a concrete modern situation, so the reveal ends in the player's actual week rather than in the ancient world only.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 56. Reveal as teaching moment
 
 The explanation renders for both players after every scored, stolen, or doubly-failed question, with the Next button below it. There is no path that skips teaching to reach the next contest.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 57. Daily Bread cycle
 
 31 authored entries selected deterministically by local date: verse, topic and summary, reflection question, prayer prompt, and reading reference. No server needed for two devices to agree on today.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 58. Daily challenge determinism
 
 Five questions chosen by hashing the date key into a seeded shuffle. Same date, same five, every device. The player faces a Disciple CPU under standard rules; completion marks once per date, replays allowed.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 59. Daily design choices
 
 Same-for-everyone makes results comparable and conversational; five questions is coffee-length; devotion renders above competition. Expanding 31 entries toward a year is roadmap work at the same authoring standard.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 60. Sound palette
 
 Warm sine and triangle tones, a slow ambient pad, brightness reserved for winning. Correct arpeggio, wrong fall, pass hand-off, steal alert, timer tick, countdown, win fanfare, lose descent, championship crown bells. Full table in [docs/sound-design.md](docs/sound-design.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 61. Synthesized, no audio files
 
 Every cue is note data rendered by WebAudio in `soundEngine.ts`. Nothing to download, cache-bust, or licence, and the arena sounds identical offline.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 62. Sound controls and safety
 
 Unlock on first gesture (autoplay-safe), mute, soundtrack toggle, volume, and cue test buttons in Settings, all persisted. If WebAudio is unavailable the game plays silently and normally.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 63. Championship format
 
 Eight entrants, single elimination: quarterfinal, semifinal, final. You plus seven demo rivals labelled Demo; demo-versus-demo matches simulate deterministically so the bracket completes around you.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 64. Rising bracket difficulty
 
 Your CPU opponent strengthens by round: Disciple, then Scholar, then Champion at 90 percent per attempt. The crown is earned against the strongest rival last.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 65. Achievements catalogue
 
 Enter the Arena, First Victory, Seasoned Contender, Century of Light, On Fire, Unquenchable, Thief in the Night, Treasury, Bibliochamp, Daily Bread, Half the Canon, Whole Counsel, each with progress toward its target.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 66. Honest championship scope
 
 No live global season ships in v1.0.0. The bracket is local and labelled; the API provides championships, leagues, divisions, and standings structures for a hosted season later.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 67. System context
 
@@ -501,6 +707,9 @@ flowchart LR
 ```
 
 The arena is complete alone; the API adds server authority, accounts-shaped data, leagues, and content administration. Detail in [docs/architecture.md](docs/architecture.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 68. Container architecture
 
@@ -525,25 +734,43 @@ flowchart TB
   Shared -.-> Endpoints
 ```
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 69. Frontend structure
 
 `App.tsx` (997 lines) is the shell: hash routing over 15 views, match orchestration, CPU turns, timer, one-time history recording. Pure logic sits outside React in the engine and sound engine; content in data modules; persistence in `features/storage.ts`; primitives in `components/ui.tsx`; one design system in `styles/app.css`.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 70. Pure engine design
 
 `matchEngine.ts` (515 lines) is framework-free: create/answer/pass/tick/next, scoring, CPU choice, bracket build/advance/simulate, daily selection, achievements, book progress, validation. Inputs in, new state out, which is why 40 engine tests run in Node.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 71. State and persistence
 
 React state for the session; namespaced local-storage keys for profile, history, bookmarks, notes, progress, bracket, daily completions, championships won, and sound settings. Clearing history preserves study data by design.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 72. Backend structure
 
 Minimal APIs grouped by concern (platform, players, questions, matches, competition, study, admin), domain entities, DTOs, validators, security middleware, rate limiting, Swagger in development, and the store behind `IBibliochampStore`. Composition root is `Program.cs` with configuration-bound options and no secrets.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 73. Shared contracts package
 
 `@czerny-systems/bibliochamp-shared` exports domain types, game-rule constants, API envelopes, and typed `/api/v1` route constants so TypeScript clients never hand-type URLs or re-derive rules.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 74. ERD and data model
 
@@ -563,69 +790,120 @@ erDiagram
 
 Full entity table and invariants in [docs/data-model.md](docs/data-model.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 75. Hidden answers invariant
 
 API question payloads omit the correct index and explanation until resolution or explicit reveal. The server validates turn, phase, and attempts, then scores. Clients render; they never grade.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 76. Idempotency
 
 Answer and pass actions accept idempotency keys; retries return the original result instead of double-scoring. Match history records exactly once however a match finishes, guarded on both sides.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 77. Configuration and options
 
 Product identity, CORS origins, rate limits, persistence provider, and game-rule knobs bind from appsettings plus environment overrides (`ProductOptions.cs`). Secrets arrive via environment or secret manager only.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 78. Design system
 
-Midnight sapphire scale, gold scale, liquid-glass cards with backdrop blur, Cinzel display, EB Garamond verses, Inter UI, 20px radii, gold focus rings, mobile-first stacking. One stylesheet, no parallel theme copies.
+Sapphire neumorphism with gold: raised dual-shadow buttons/cards/choices (pressed out), inset-shadow inputs/search/explanation panels (pressed in), active presses sink, correct is gold glow with a check label, wrong is dim sunken sapphire with a cross, and a color audit (`scripts/color-audit.py`) fails any isolated non-sapphire/gold color. Cinzel display, EB Garamond verses, Inter UI, 22px radii, gold focus rings, measured contrast (ink 14.75:1 on surface), mobile-first stacking. One stylesheet, no parallel theme copies. See [docs/design-system.md](docs/design-system.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 79. Accessibility posture
 
 Semantic buttons and labels, aria-labelled choices with eliminated state, visible focus, no colour-only meaning, sound-optional design, reduced-motion respect, phone-first layout. Gaps and the no-unearned-compliance-claims rule are in [docs/accessibility.md](docs/accessibility.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 80. Security posture
 
 Hidden answers, server authority, validation, rate limiting, config-driven CORS, security headers, audit log, non-root containers, demo labelling, and an explicit list of what is not shipped (real auth, PostgreSQL, TLS) in [docs/security.md](docs/security.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 81. API summary
 
 ASP.NET Core (.NET 8) minimal APIs: **157 routes under `/api/v1`** plus `GET /` and `GET /health`. Problem-details errors, rate limiting (429), config-driven CORS, Swagger in development, demo auth in this build. Full reference in [docs/api-reference.md](docs/api-reference.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 82. Platform routes (25)
 
 Health live/ready, version, product, demo auth (login, guest, me, session, logout, refresh), settings, books, categories, difficulties, search, audit log with CSV export, and stats overview.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 83. Player routes (14)
 
 Player CRUD plus stats, rank, history, matches, achievements, bookmarks, notes, and study progress per player.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 84. Question and daily routes (21)
 
 Question list/search/random/count/coverage, by-book/category/difficulty, get, reveal, explanation; daily content by date and facet, challenge set, history, and attempt recording.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 85. Match routes (21)
 
 Match lists (all, active, completed, by player), create/get/delete, state, scoreboard, history, current question, result, and turn actions: start, answer, pass, steal, steal decline, next, finish, forfeit, rematch.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 86. Competition routes (44)
 
 Championships with entrants, bracket, match results, advance, finish, standings; leagues and divisions with members and standings; eight leaderboard kinds; achievement catalog and evaluation.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 87. Study routes (17)
 
 Bookmarks and notes CRUD, study books, per-player per-book progress with summary and complete actions, and study sessions.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 88. Admin routes (15)
 
 Overview, coverage, question CRUD and export, import validate and import, player suspend/reinstate/reset-stats, audit log, and demo seed reset. Audited throughout.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 89. API conventions
 
 Versioned `/api/v1` base; breaking changes get a new version. Demo payloads carry `isDemo` where the shape supports it. The shared package mirrors routes as typed constants.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 90. Prerequisites
 
 Node 20 or newer for the web arena and shared package; .NET 8 SDK for the API; Docker optional for the compose stack; Chromium only if recapturing screenshots; ffmpeg only if rebuilding the demo MP4.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 91. Install
 
@@ -635,6 +913,9 @@ npm ci
 
 Installs the workspace (web arena plus shared package) from the lockfile.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 92. Run the web arena
 
 ```bash
@@ -642,6 +923,9 @@ npm run dev     # http://localhost:5173
 ```
 
 Fully playable alone: full bank, CPU, pass-and-play, daily, study, bracket, sound.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 93. Run the API
 
@@ -651,6 +935,9 @@ dotnet run --project apps/api/Bibliochamp.Api
 
 Serves `/api/v1` with Swagger in development and the labelled demo seed (40 sample questions, demo players).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 94. Build everything
 
 ```bash
@@ -658,6 +945,9 @@ npm run build                                   # tsc + vite build
 npm --prefix packages/shared run build          # shared contracts
 dotnet build apps/api/Bibliochamp.sln -c Release
 ```
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 95. Test commands
 
@@ -668,6 +958,9 @@ dotnet test apps/api/Bibliochamp.sln -c Release # 82 backend cases
 
 Frontend suite and build verified for v1.0.0; rerun the backend suite on a .NET 8 machine before production reliance. Detail in [docs/testing.md](docs/testing.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 96. Docker compose stack
 
 ```bash
@@ -675,6 +968,9 @@ docker compose up --build   # web :8083, api :5080
 ```
 
 Web image serves the static arena via nginx with SPA fallback; API image runs non-root with a healthcheck. The arena still plays locally if the API is down.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 97. Recapture screenshots and demo
 
@@ -685,101 +981,176 @@ python3 scripts/build-demo-assets.py     # hero, animated SVG, MP4
 python3 scripts/measure.py               # scale counts for docs
 ```
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 98. Deployment shapes
 
 Local development, compose evaluation, and a production topology adding OIDC auth, PostgreSQL, TLS, secret management, and full-bank import. Checklist and rollback in [docs/deployment.md](docs/deployment.md); on-call guidance in [docs/runbook.md](docs/runbook.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 99. Environment and secrets
 
 No secrets in the repository. Connection strings and identity settings arrive via environment or secret manager; CORS origins and rate limits are configuration. Rotate anything that ever touched a shell history.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 100. npm package
 
 `@czerny-systems/bibliochamp-shared` version 1.0.0: domain types, rule constants, API envelopes, route constants. Published to GitHub Packages with restricted access and `UNLICENSED` licence metadata. Installing it grants no licence; see LICENSE.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 101. NuGet package
 
 `CzernySystems.Bibliochamp.Api` version 1.0.0, `IsPackable` enabled, proprietary LICENSE file and README packed inside, deliberately no open-source licence expression. Published to GitHub Packages on version tags.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 102. CI workflow
 
 `.github/workflows/ci.yml`: frontend tests and build, shared package build, backend restore/build/test/pack, and a branding guard enforcing the canonical URL and proprietary licence presence.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 103. Publish workflow
 
 `.github/workflows/publish-packages.yml` publishes the npm and NuGet packages to GitHub Packages on `v*.*.*` tags using the workflow token, with restricted npm access.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 104. Release workflow
 
 `.github/workflows/release.yml` tests and builds everything, packs the npm tarball and NuGet package, bundles the web dist, and creates the GitHub Release with `RELEASE-v1.0.0.md` notes plus demo MP4 and hero image.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 105. Changelog and release notes
 
 History in [CHANGELOG.md](CHANGELOG.md); the v1.0.0 story, honest limits, and licence notice in [RELEASE-v1.0.0.md](RELEASE-v1.0.0.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 106. Issue and PR templates
 
 Bug, feature, and question-bank correction templates plus a PR checklist covering tests, screenshots, secrets, canonical URL, and the proprietary notice.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 107. Documentation index
 
 Guides: [architecture](docs/architecture.md), [game rules](docs/game-rules.md), [question bank](docs/question-bank.md), [explanation model](docs/explanation-model.md), [daily content](docs/daily-content.md), [sound design](docs/sound-design.md), [championship](docs/championship.md), [API reference](docs/api-reference.md), [data model](docs/data-model.md), [security](docs/security.md), [deployment](docs/deployment.md), [testing](docs/testing.md), [accessibility](docs/accessibility.md), [contributing](docs/contributing.md), [roadmap](docs/roadmap.md), [runbook](docs/runbook.md), [glossary](docs/glossary.md), [admin guide](docs/admin-guide.md), [player guide](docs/player-guide.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 108. Architecture decision records
 
 Twelve ADRs in [docs/adr](docs/adr/README.md): proprietary licence, three attempts and steal, nine-part explanation, pure engine, hash routing, synthesized sound, deterministic daily, demo labelling, hidden answers, store strategy, demo auth seam, and real-capture screenshots.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 109. Player guide
 
 [docs/player-guide.md](docs/player-guide.md) walks a new player from first match to championship, daily, study, sound, and on-device data, with screenshots.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 110. Admin guide
 
 [docs/admin-guide.md](docs/admin-guide.md) covers coverage checks, export/validate/import content operations, moderation, seed management, and settings discipline.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 111. Roadmap
 
 Production-real first (OIDC, PostgreSQL, full-bank import, test gate, trademark clearance), then connected play (SignalR, seasons, sync), then depth (bank growth, daily expansion, study plans, accessibility audit). See [docs/roadmap.md](docs/roadmap.md).
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 112. Offline and local-first play
 
 The full bank, engine, daily cycle, and sound ship in the web bundle, so the arena plays with no server and no account. Connected API features layer on without taking local play away.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 113. Data ownership on device
 
 Profile, history, bookmarks, notes, progress, bracket, and sound settings live in browser local storage under namespaced keys. Clearing history keeps study data; nothing leaves the device in local play.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 114. Keyboard play
 
 Choices and actions are real buttons with visible gold focus rings, labelled fields throughout setup and study, and no interaction that requires a pointer. Sound cues always have visible equivalents.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 115. Performance notes
 
 The production bundle is a single-page arena; hashed assets cache immutably behind nginx or a CDN. The question bank is the bulk of the payload by design: content is the product, and it loads once.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 116. Versioning policy
 
 Product versions follow semantic versioning; the API is versioned at `/api/v1` and breaking changes get a new base path. Packages version with the product for v1.0.0.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 117. Content correction process
 
 Wrong answer, reference, or explanation reports use the question-bank issue template with the exact prompt and a verifiable source. Corrections are reviewed, validated, and recorded in the changelog.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 118. Evaluation use
 
 Repository viewing, release downloads, and package installation are for evaluation only and grant no licence. That sentence is repeated in the licence, package metadata, templates, and release notes on purpose.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 119. Support and licensing enquiries
 
 Commercial licensing, hosted deployment, and product enquiries go through Czerny Systems at https://www.czernysystems.com. Security reports should be private, never public issues with exploit detail.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 120. Quality gates
 
 CI runs frontend tests and build, shared package build, backend build/test/pack, and a branding guard. Screenshot recapture is required when the UI changes; docs update in the same change as behaviour.
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 121. Future direction summary
 
 Real auth and PostgreSQL first, then SignalR connected play and hosted seasons, then bank and daily depth. The full queue with explicit non-goals is in [docs/roadmap.md](docs/roadmap.md).
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 122. Honest limits and scope
 
@@ -790,6 +1161,9 @@ Real auth and PostgreSQL first, then SignalR connected play and hosted seasons, 
 - **Persistence:** in-memory demo store in this build; PostgreSQL is the canonical production database behind the same interface.
 - **Name:** Bibliochamp checked clear in web search, which is not trademark clearance.
 - **No live global rankings:** leaderboard demo rivals are labelled Demo; your row is your real local record.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 123. Licence: proprietary, all rights reserved
 
@@ -802,6 +1176,9 @@ Copyright (c) 2026 Czerny Systems. The software, including source code, question
 Commercial use, redistribution, hosting, or incorporation into another product requires a written licence from Czerny Systems: https://www.czernysystems.com
 
 Full text: [LICENSE](LICENSE). The software is provided as-is, without warranty of any kind.
+
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
 
 ## 124. Folder tree (generated)
 
@@ -1015,8 +1392,13 @@ bibliochamp/
 └── RELEASE-v1.0.0.md
 ```
 
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>
+
 ## 125. Built by Czerny Systems
 
 Bibliochamp is built by **Czerny Systems**, Derry, New Hampshire: https://www.czernysystems.com
 
 Sixty-six books. Three attempts. One steal. Answer with courage, and let every question teach you something eternal.
+
+<p align="center"><a href="#top"><img src="docs/assets/back-to-top.svg" alt="Back to top" width="170" height="44" /></a></p>

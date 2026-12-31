@@ -1,37 +1,15 @@
 {
   "captures": [
     {
-      "slug": "home",
-      "route": "#/home",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 346035,
-      "svgBytes": 97013,
-      "pngSha256": "9a62df96b79b5805cb98ca01c22d992b841653c0f59350bf0941a4861266075c"
-    },
-    {
-      "slug": "home-phone",
-      "route": "#/home",
-      "viewport": "phone",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 780,
-      "height": 1688,
-      "pngBytes": 383564,
-      "svgBytes": 129927,
-      "pngSha256": "f304d7ba39336b4be4118f00eca3b179bf5a48a82dc06a10e87f7dcb3476e37b"
-    },
-    {
       "slug": "play",
       "route": "#/play",
       "viewport": "desktop",
       "title": "Bibliochamp — Bible Championship Arena",
       "width": 1440,
       "height": 900,
-      "pngBytes": 304849,
-      "svgBytes": 89889,
-      "pngSha256": "4af3337e3a5067cbfb443bb5e6f117bf1741334d6cf965ff27b4ab418dc080cf"
+      "pngBytes": 450239,
+      "svgBytes": 98665,
+      "pngSha256": "348f94412dfc4a97cb81d7eabfd0659a0112898e451b7ea53c3a76e801e1ab9f"
     },
     {
       "slug": "play-phone",
@@ -40,86 +18,9 @@
       "title": "Bibliochamp — Bible Championship Arena",
       "width": 780,
       "height": 1688,
-      "pngBytes": 348203,
-      "svgBytes": 114451,
-      "pngSha256": "0a1ba4cb75330e1548da65179795e51c4058f0ac61f0617e19507820aa68eceb"
-    },
-    {
-      "slug": "match",
-      "route": "#/play",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 333540,
-      "svgBytes": 98058,
-      "pngSha256": "b0f1acca9429a1828c28100b198c2959087b0c805ae9becfcb38c1c90e89e825"
-    },
-    {
-      "slug": "match-phone",
-      "route": "#/play",
-      "viewport": "phone",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 780,
-      "height": 1688,
-      "pngBytes": 404554,
-      "svgBytes": 147368,
-      "pngSha256": "7036c29e96438b1ad7e944074600b8ad711979f1c0d5f402514f86158e43970f"
-    },
-    {
-      "slug": "championship",
-      "route": "#/championship",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 358960,
-      "svgBytes": 97345,
-      "pngSha256": "b3b0a195985bfe2feddbbbb3a73b816b51693e02d789d99b36d362169dddfcc8"
-    },
-    {
-      "slug": "championship-phone",
-      "route": "#/championship",
-      "viewport": "phone",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 780,
-      "height": 1688,
-      "pngBytes": 377051,
-      "svgBytes": 131391,
-      "pngSha256": "e73ee6eb1d26f3a0170f569e088f631ea4abfd981bdbb0ce70f760f05bdd3ec8"
-    },
-    {
-      "slug": "leaderboard",
-      "route": "#/leaderboard",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 328926,
-      "svgBytes": 95804,
-      "pngSha256": "0d879b6e44ad4aaa78d7c2297f36561a35ae829d20d03c036584caf5dea58348"
-    },
-    {
-      "slug": "daily",
-      "route": "#/daily",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 361249,
-      "svgBytes": 106214,
-      "pngSha256": "e71f79f29ac61a83aa7c7bcdb4e7144bc2e1f5f3359a90d72b6e05d4bac4f274"
-    },
-    {
-      "slug": "daily-phone",
-      "route": "#/daily",
-      "viewport": "phone",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 780,
-      "height": 1688,
-      "pngBytes": 391600,
-      "svgBytes": 137944,
-      "pngSha256": "d9196a9e1b85811fa562f7bcfab5ad7b58cd520e62f1a88e4d4b7d5d7b0f80c6"
+      "pngBytes": 620662,
+      "svgBytes": 124655,
+      "pngSha256": "5548508640b6de672573f66f89635c8efeaf239ae6a65904d3a8965cb90dd39b"
     },
     {
       "slug": "study",
@@ -128,9 +29,9 @@
       "title": "Bibliochamp — Bible Championship Arena",
       "width": 1440,
       "height": 900,
-      "pngBytes": 328747,
-      "svgBytes": 109470,
-      "pngSha256": "7d6e71d39ab4c63921d4d96ca59293bb160b46e7af45043b2ff8a1e0a51c55ce"
+      "pngBytes": 493211,
+      "svgBytes": 114142,
+      "pngSha256": "ad73d937bd0fb12dafa977ad7ccea2fe0ff0b27a7b396654f01d4c933f84a690"
     },
     {
       "slug": "study-phone",
@@ -139,53 +40,9 @@
       "title": "Bibliochamp — Bible Championship Arena",
       "width": 780,
       "height": 1688,
-      "pngBytes": 389939,
-      "svgBytes": 147276,
-      "pngSha256": "b41584f84dc79527a9faa52b0466f3e7a621c7c6e85c1dd50ebd255b58b66093"
-    },
-    {
-      "slug": "books",
-      "route": "#/books",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 358245,
-      "svgBytes": 133542,
-      "pngSha256": "41dc403ea4916d0bf12dd1a9c17bf1b449e6ae9a355223c0d921dd00f80f163a"
-    },
-    {
-      "slug": "books-phone",
-      "route": "#/books",
-      "viewport": "phone",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 780,
-      "height": 1688,
-      "pngBytes": 388230,
-      "svgBytes": 113792,
-      "pngSha256": "7998112c54275b79edc9fe7504558e257f24b7dd0c8626e74e7a308200c6f948"
-    },
-    {
-      "slug": "profile",
-      "route": "#/profile",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 303242,
-      "svgBytes": 82124,
-      "pngSha256": "f49082ab59f137e4381b5c8cd8458a629f1504dc4c7f312fc30eee6ba09c46fb"
-    },
-    {
-      "slug": "achievements",
-      "route": "#/achievements",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 363769,
-      "svgBytes": 76581,
-      "pngSha256": "9ece6f77aea8ce68af993c998d7f1d53a19dcc7077673429d32b447154fae6e8"
+      "pngBytes": 557053,
+      "svgBytes": 147432,
+      "pngSha256": "2c32c6466319bb23e26575f50f0a03b0260977af84a19e5a3c676310c703c785"
     },
     {
       "slug": "settings",
@@ -194,42 +51,9 @@
       "title": "Bibliochamp — Bible Championship Arena",
       "width": 1440,
       "height": 900,
-      "pngBytes": 323841,
-      "svgBytes": 97097,
-      "pngSha256": "491097b6331838c6316c2c09094b6fea74cecf59abb3423d1b9d8d89765a456d"
-    },
-    {
-      "slug": "help",
-      "route": "#/help",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 419132,
-      "svgBytes": 173349,
-      "pngSha256": "254e7fc1c8652cf7cb8d9a4f733471cf771c1362f5b7f2f0d7ab8cee7925e519"
-    },
-    {
-      "slug": "admin",
-      "route": "#/admin",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 348377,
-      "svgBytes": 105834,
-      "pngSha256": "6de40e631afbf95b4876924a2298784d6f73dcb5fd66ed39b775b2d2203a962a"
-    },
-    {
-      "slug": "about",
-      "route": "#/about",
-      "viewport": "desktop",
-      "title": "Bibliochamp — Bible Championship Arena",
-      "width": 1440,
-      "height": 900,
-      "pngBytes": 360942,
-      "svgBytes": 113754,
-      "pngSha256": "e71f47719c9b3b79e4a3fdc9cea9bb461f3d2f7418d3143f06e77fb55a1b165c"
+      "pngBytes": 543754,
+      "svgBytes": 104037,
+      "pngSha256": "28b919ffb9be6d235efd28e7cb4d54a83adff76ce8cf66d51d5b11514fb35f13"
     }
   ],
   "failures": []

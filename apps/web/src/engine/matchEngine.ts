@@ -429,17 +429,17 @@ export function simulateBracketMatch(bracket: Bracket, matchId: string, seedText
 export function evaluateAchievements(stats: CareerStats): Achievement[] {
   const defs: { id: string; title: string; description: string; icon: string; target: number; progress: number }[] = [
     { id: "first-match", title: "Enter the Arena", description: "Play your first match", icon: "⚔", target: 1, progress: stats.matchesPlayed },
-    { id: "first-win", title: "First Victory", description: "Win a match", icon: "🏆", target: 1, progress: stats.wins },
-    { id: "ten-wins", title: "Seasoned Contender", description: "Win 10 matches", icon: "🛡", target: 10, progress: stats.wins },
-    { id: "century", title: "Century of Light", description: "Answer 100 questions correctly", icon: "💡", target: 100, progress: stats.correctAnswers },
-    { id: "streak-5", title: "On Fire", description: "Reach a 5-answer streak", icon: "🔥", target: 5, progress: stats.bestStreak },
-    { id: "streak-10", title: "Unquenchable", description: "Reach a 10-answer streak", icon: "🌋", target: 10, progress: stats.bestStreak },
-    { id: "steal-10", title: "Thief in the Night", description: "Win 10 questions on a steal", icon: "🦉", target: 10, progress: stats.stealsWon },
-    { id: "score-5000", title: "Treasury", description: "Score 5,000 career points", icon: "👑", target: 5000, progress: stats.totalScore },
-    { id: "champion", title: "Bibliochamp", description: "Win the Championship bracket", icon: "🏅", target: 1, progress: stats.championshipsWon },
-    { id: "daily-7", title: "Daily Bread", description: "Complete 7 daily challenges", icon: "🍞", target: 7, progress: stats.dailyChallengesCompleted },
-    { id: "books-33", title: "Half the Canon", description: "Answer correctly from 33 books", icon: "📚", target: 33, progress: stats.booksCovered },
-    { id: "books-66", title: "Whole Counsel", description: "Answer correctly from all 66 books", icon: "📖", target: 66, progress: stats.booksCovered },
+    { id: "first-win", title: "First Victory", description: "Win a match", icon: "♕", target: 1, progress: stats.wins },
+    { id: "ten-wins", title: "Seasoned Contender", description: "Win 10 matches", icon: "⛨", target: 10, progress: stats.wins },
+    { id: "century", title: "Century of Light", description: "Answer 100 questions correctly", icon: "✦", target: 100, progress: stats.correctAnswers },
+    { id: "streak-5", title: "On Fire", description: "Reach a 5-answer streak", icon: "★", target: 5, progress: stats.bestStreak },
+    { id: "streak-10", title: "Unquenchable", description: "Reach a 10-answer streak", icon: "♨", target: 10, progress: stats.bestStreak },
+    { id: "steal-10", title: "Thief in the Night", description: "Win 10 questions on a steal", icon: "☾", target: 10, progress: stats.stealsWon },
+    { id: "score-5000", title: "Treasury", description: "Score 5,000 career points", icon: "♛", target: 5000, progress: stats.totalScore },
+    { id: "champion", title: "Bibliochamp", description: "Win the Championship bracket", icon: "★", target: 1, progress: stats.championshipsWon },
+    { id: "daily-7", title: "Daily Bread", description: "Complete 7 daily challenges", icon: "✦", target: 7, progress: stats.dailyChallengesCompleted },
+    { id: "books-33", title: "Half the Canon", description: "Answer correctly from 33 books", icon: "☰", target: 33, progress: stats.booksCovered },
+    { id: "books-66", title: "Whole Counsel", description: "Answer correctly from all 66 books", icon: "☰", target: 66, progress: stats.booksCovered },
   ];
   return defs.map((d) => ({ ...d, progress: Math.min(d.progress, d.target), unlocked: d.progress >= d.target }));
 }
