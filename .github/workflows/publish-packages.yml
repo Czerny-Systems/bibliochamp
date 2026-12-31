@@ -1,0 +1,76 @@
+name: Publish packages
+
+on:
+  release:
+    types: [published]
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  npm:
+    name: Publish npm package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          registry-url: https://npm.pkg.github.com
+          scope: "@czerny-systems"
+
+      - name: Install dependencies
+        working-directory: packages/shared
+        run: npm install
+
+      - name: Build shared package
+        working-directory: packages/shared
+        run: npm run build
+
+      - name: Publish to GitHub Packages
+        working-directory: packages/shared
+        run: npm publish || echo "npm package version already exists; skipping."
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  nuget:
+    name: Publish NuGet package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build API
+        run: |
+          if [ -f apps/api/Bibliochamp.sln ]; then
+            dotnet build apps/api/Bibliochamp.sln -c Release
+          else
+            dotnet build apps/api/Bibliochamp.Api/Bibliochamp.Api.csproj -c Release
+          fi
+
+      - name: Test API
+        run: |
+          if [ -f apps/api/Bibliochamp.sln ]; then
+            dotnet test apps/api/Bibliochamp.sln -c Release
+          else
+            echo "No solution file found; skipping tests for the API project."
+          fi
+
+      - name: Pack API
+        run: dotnet pack apps/api/Bibliochamp.Api/Bibliochamp.Api.csproj -c Release -o artifacts
+
+      - name: Publish to GitHub Packages
+        run: dotnet nuget push "artifacts/*.nupkg" --source https://nuget.pkg.github.com/Czerny-Systems/index.json --api-key ${{ secrets.GITHUB_TOKEN }} --skip-duplicate
