@@ -1,0 +1,6 @@
+# Purpose: issue template routing for Bibliochamp (proprietary, Czerny Systems).
+blank_issues_enabled: true
+contact_links:
+  - name: Czerny Systems
+    url: https://www.czernysystems.com
+    about: Commercial licensing and product enquiries.

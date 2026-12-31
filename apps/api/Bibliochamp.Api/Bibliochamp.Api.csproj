@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- Purpose: Bibliochamp API project (.NET 8 minimal APIs). Proprietary. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Bibliochamp.Api</RootNamespace>
+    <AssemblyName>Bibliochamp.Api</AssemblyName>
+    <Version>1.0.0</Version>
+    <PackageId>CzernySystems.Bibliochamp.Api</PackageId>
+    <Authors>Czerny Systems</Authors>
+    <Company>Czerny Systems</Company>
+    <Copyright>Copyright (c) 2026 Czerny Systems. All rights reserved.</Copyright>
+    <Description>Bibliochamp API: ASP.NET Core (.NET 8) Bible championship game backend by Czerny Systems - players, questions with hidden answers, server-authoritative matches (three attempts, steal, scoring, streaks, idempotency), daily content, championships and brackets, leagues, leaderboards, achievements, bookmarks, notes, study progress across 66 books, admin import and audit log under /api/v1. Proprietary software; all rights reserved; no license is granted by this package metadata.</Description>
+    <!-- Proprietary: deliberately NO PackageLicenseExpression. The packed
+         LICENSE file carries the All Rights Reserved terms. -->
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <PackageProjectUrl>https://www.czernysystems.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Czerny-Systems/bibliochamp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>bibliochamp;bible;game;championship;quiz;aspnetcore;czerny-systems;proprietary</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+    <!-- Required: Microsoft.NET.Sdk.Web defaults IsPackable to false, which
+         makes dotnet pack succeed silently while producing no .nupkg. -->
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="\" Link="README.md" />
+    <None Include="../../../LICENSE" Pack="true" PackagePath="\" Link="LICENSE" />
+  </ItemGroup>
+</Project>

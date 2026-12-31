@@ -1,0 +1,16 @@
+{
+  "name": "bibliochamp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bibliochamp \u2014 Bible game and championship app by Czerny Systems. https://www.czernysystems.com",
+  "workspaces": [
+    "apps/web",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "test": "npm --prefix apps/web test"
+  },
+  "license": "UNLICENSED"
+}
