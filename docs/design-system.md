@@ -88,9 +88,12 @@ rights reserved; see [LICENSE](../LICENSE).
 ## Long README principle
 
 Every long Czerny Systems README carries a center-aligned, transparent,
-subtly bouncing "Back to top" link after each major section, returning to
-the top anchor. Jerathel's principle and refinement (2026-12-31), kept for
-every long README. GitHub strips CSS animation in READMEs, so the bounce
-lives in an animated SVG asset (`docs/assets/back-to-top.svg`, transparent
-background, gold arrow gently bobbing over sapphire/gold text), linked to
-`#top` and centered. Bibliochamp carries 127 across its 125 sections.
+subtly bouncing "Back to top" link at major part boundaries only, not
+after every section: one where a reader finishing a big block (features,
+game rules, question bank, architecture, API, deployment, packages) would
+want a way home. Jerathel's principle and refinement (2026-12-31): a
+button after every section is too redundant. GitHub strips CSS animation
+in READMEs, so the bounce lives in an animated SVG asset
+(`docs/assets/back-to-top.svg`, transparent background, gold arrow gently
+bobbing over sapphire/gold text), linked to `#top` and centered.
+Bibliochamp carries 10 across its 125 sections.
